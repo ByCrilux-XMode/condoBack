@@ -171,9 +171,14 @@ MEDIA_ROOT = BASE_DIR / "media"
 
 
 CORS_ALLOW_ALL_ORIGINS = True
+
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:3000",# tu frontend
     "http://10.0.2.2:8080",# android emulator
     'http://192.168.0.5:8080',
+    "http://condominio_contendor_front:3000",
+    "http://localhost:3001"
 ]
+
 CORS_ALLOW_CREDENTIALS = True
+#condominio_contendor_front
